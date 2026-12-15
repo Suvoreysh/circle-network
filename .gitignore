@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build files
+dist/
+src_backup/
+
+# Archives
+*.zip
+
+# Database files
+*.sqlite
+*.sqlite3
+*.sql
+
+# Laravel
+server/storage/logs/*.log
+server/storage/app/public/*
+server/public/storage
+server/bootstrap/cache/*.php
+server/storage/framework/sessions/*
+server/storage/framework/views/*
+server/storage/framework/cache/data/*
+
+# System files
+.DS_Store
+Thumbs.db
